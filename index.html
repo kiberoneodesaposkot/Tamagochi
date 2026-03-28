@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Віртуальний Тамагочі</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- 1. Заголовок з ім'ям домашнього улюбленця -->
+        <h1 id="petName">Пухнастик</h1>
+        
+        <!-- Вибір тваринки -->
+        <div class="pet-selector">
+            <h3>Оберіть улюбленця 🐾</h3>
+            <div class="pet-options">
+                <div class="pet-option" data-pet="dog">
+                    <div class="pet-option-emoji">🐶</div>
+                    <div class="pet-option-name">Собачка</div>
+                </div>
+                <div class="pet-option" data-pet="cat">
+                    <div class="pet-option-emoji">🐱</div>
+                    <div class="pet-option-name">Котик</div>
+                </div>
+                <div class="pet-option" data-pet="rabbit">
+                    <div class="pet-option-emoji">🐰</div>
+                    <div class="pet-option-name">Зайчик</div>
+                </div>
+                <div class="pet-option" data-pet="hamster">
+                    <div class="pet-option-emoji">🐹</div>
+                    <div class="pet-option-name">Хом'ячок</div>
+                </div>
+                <div class="pet-option" data-pet="bird">
+                    <div class="pet-option-emoji">🐦</div>
+                    <div class="pet-option-name">Пташка</div>
+                </div>
+                <div class="pet-option" data-pet="penguin">
+                    <div class="pet-option-emoji">🐧</div>
+                    <div class="pet-option-name">Пінгвін</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Блок з параметрами (ситість, настрій, енергія) -->
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-label">🍗 Ситий:</span>
+                <div class="stat-bar">
+                    <div id="hungerFill" class="stat-fill hunger-fill"></div>
+                </div>
+                <span id="hungerValue" class="stat-value">100</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">😊 Настрій:</span>
+                <div class="stat-bar">
+                    <div id="moodFill" class="stat-fill mood-fill"></div>
+                </div>
+                <span id="moodValue" class="stat-value">100</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">⚡ Енергія:</span>
+                <div class="stat-bar">
+                    <div id="energyFill" class="stat-fill energy-fill"></div>
+                </div>
+                <span id="energyValue" class="stat-value">100</span>
+            </div>
+        </div>
+
+        <!-- 4. Місце для відображення емоцій улюбленця (смайлик) -->
+        <div class="pet-emoji-container">
+            <div id="petEmoji" class="pet-emoji">🐶</div>
+            <div id="statusMessage" class="status-message"></div>
+        </div>
+
+        <!-- 3. Кнопки: Годувати, Грати, Спати -->
+        <div class="buttons">
+            <button id="feedBtn" class="action-btn feed-btn">🍎 Годувати</button>
+            <button id="playBtn" class="action-btn play-btn">🎾 Грати</button>
+            <button id="sleepBtn" class="action-btn sleep-btn">😴 Спати</button>
+        </div>
+
+        <!-- Додаткова інформація -->
+        <div class="footer-note">
+            <p>Слідкуй за рівнями! Подвійний клік на смайлик для перезапуску</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
